@@ -1,24 +1,38 @@
-# Hi, I’m Ramachandran B
+# ![Ramachandran B — Full-stack web and mobile development](./assets/profile-banner.svg)
 
-**MCA student and aspiring full-stack developer**
+**MCA student at RVS College of Arts and Science, Coimbatore**
 
-I study at RVS College of Arts and Science in Coimbatore. I build web and mobile apps with React, React Native, and the MERN stack. My projects include campus tools for managing complaints and reviewing ideas, and a finance tracker that stores data on the device.
+I build campus tools and mobile apps, from React interfaces to Express APIs. My recent projects span campus complaint management, a departmental innovation portal, and a finance tracker that works offline.
 
 [Portfolio source](https://github.com/ramachandran0505/Portfolio) · [LinkedIn](https://www.linkedin.com/in/ramachandran-exe/) · [Email](mailto:ramachandranboominathan@gmail.com)
 
-## Featured projects
+## Selected projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Ticket Management System](https://github.com/ramachandran0505/Tms-App) | Lets users raise campus complaints, admins assign tickets, and staff update their status through resolution. | React, Node.js, Express, MongoDB, JWT |
-| [RVSCAS DevSphere](https://github.com/ramachandran0505/Rvscas-DevSphere) | Showcases MCA projects and events. Students can submit ideas, track their status, and share feedback. | React, Vite, Node.js, Express, MongoDB |
-| [FinovaX](https://github.com/ramachandran0505/FinovaX) | Tracks transactions and spending by category with local storage and light and dark themes. | React Native, Expo, AsyncStorage |
+### Ticket Management System
 
-## Tech stack
+I built a workflow that takes a campus complaint from submission to resolution. Users raise tickets, admins assign them, and staff update the status as work progresses.
 
-- **Web and mobile** · JavaScript, React, React Native, Expo, HTML, CSS, Bootstrap
-- **Backend and database** · Node.js, Express, REST APIs, JWT authentication, MongoDB, MongoDB Atlas
-- **Development and deployment** · Git, GitHub, Postman, Vercel
+**React · Node.js · Express · MongoDB · JWT** · [View source](https://github.com/ramachandran0505/Tms-App)
+
+### RVSCAS DevSphere
+
+An innovation portal for the MCA department. Students can explore projects and events, submit ideas, and track their submissions. An admin dashboard supports idea review and feedback moderation.
+
+**React · Vite · Node.js · Express · MongoDB** · [View source](https://github.com/ramachandran0505/Rvscas-DevSphere)
+
+### FinovaX
+
+A finance tracker that stores transactions on the device. Users can review spending by category and switch between light and dark themes.
+
+**React Native · Expo · AsyncStorage** · [View source](https://github.com/ramachandran0505/FinovaX)
+
+## How I build
+
+| Area | Tools and skills |
+| --- | --- |
+| Web and mobile | JavaScript, React, React Native, Expo, HTML, CSS, Bootstrap |
+| APIs and data | Node.js, Express, REST APIs, JWT, MongoDB, MongoDB Atlas |
+| Testing and deployment | Postman, Git, GitHub, Vercel |
 
 ## Experience and education
 
@@ -26,4 +40,4 @@ I study at RVS College of Arts and Science in Coimbatore. I build web and mobile
 - **Web Development Intern** · IDM Tech Park, Erode · May 2024. Built and maintained responsive web pages using HTML, CSS, and JavaScript.
 - **BCA** · Sengunthar Arts and Science College, Tiruchengode · 2025
 
-I’m currently deepening my skills in REST API design, MongoDB indexing, and cloud deployment. Outside coding, I enjoy playing basketball and solving puzzles.
+I’m currently deepening my skills in REST API design, MongoDB indexing, and cloud deployment. Outside coding, I enjoy basketball and puzzles.
