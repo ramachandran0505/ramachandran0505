@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-labelledby="title summary">
+  <title id="title">RVSCAS DevSphere idea workflow</title>
+  <desc id="summary">Submit an idea, let an administrator review it, and track its status.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#743E31" opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="840" height="148" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="840" height="148" fill="#F8EDE9"/>
+    <rect width="840" height="148" fill="url(#grid)"/>
+    <path d="M4 0v148" stroke="#743E31" stroke-width="8"/>
+    <path d="M182 55h198m83 0h194" fill="none" stroke="#C58F7D" stroke-width="2" stroke-dasharray="4 7" stroke-linecap="round"/>
+    <path d="m369 50 8 5-8 5m278-10 8 5-8 5" fill="none" stroke="#743E31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(141 55)">
+      <circle r="29" fill="#FFF9F5" stroke="#C58F7D" stroke-width="1.5"/>
+      <g transform="translate(-13 -13)" stroke="#743E31" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18v-2a7 7 0 1 1 10 0v2H8Zm2 4h6M13 1v2M2 10h2m18 0h2"/></g>
+      <text y="61" text-anchor="middle" fill="#743E31" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="650">Submit idea</text>
+    </g>
+    <g transform="translate(420 55)">
+      <circle r="29" fill="#FFF9F5" stroke="#C58F7D" stroke-width="1.5"/>
+      <g transform="translate(-13 -13)" stroke="#743E31" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="18" height="18" rx="3"/><path d="M9 5V3h8v2M8 11h10m-10 5h6"/></g>
+      <text y="61" text-anchor="middle" fill="#743E31" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="650">Admin review</text>
+    </g>
+    <g transform="translate(699 55)">
+      <circle r="29" fill="#FFF9F5" stroke="#C58F7D" stroke-width="1.5"/>
+      <g transform="translate(-13 -13)" stroke="#743E31" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 25V3m0 2h15l-3 4 3 4H6"/></g>
+      <text y="61" text-anchor="middle" fill="#743E31" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="650">Check status</text>
+    </g>
+  </g>
+</svg>
