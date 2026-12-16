@@ -1,6 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-labelledby="title summary">
   <title id="title">FinovaX offline workflow</title>
   <desc id="summary">Log a transaction, save it on the device, and view spending by category.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .flow-marker { animation: move-marker 1.25s ease-in-out .35s backwards; }
+      .flow-marker-next { animation-delay: 1.55s; }
+      @keyframes move-marker {
+        from { opacity: 0; transform: translateX(0); }
+        18% { opacity: .95; }
+        77% { opacity: .95; }
+        to { opacity: 0; transform: translateX(183px); }
+      }
+    }
+  </style>
   <defs>
     <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
       <circle cx="8" cy="8" r="1" fill="#3E4D79" opacity=".12"/>
@@ -13,6 +25,8 @@
     <path d="M4 0v148" stroke="#3E4D79" stroke-width="8"/>
     <path d="M182 55h198m83 0h194" fill="none" stroke="#9CA8CA" stroke-width="2" stroke-dasharray="4 7" stroke-linecap="round"/>
     <path d="m369 50 8 5-8 5m278-10 8 5-8 5" fill="none" stroke="#3E4D79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="flow-marker" cx="188" cy="55" r="4" fill="#3E4D79" opacity="0"/>
+    <circle class="flow-marker flow-marker-next" cx="467" cy="55" r="4" fill="#3E4D79" opacity="0"/>
     <g transform="translate(141 55)">
       <circle r="29" fill="#FAFAFF" stroke="#9CA8CA" stroke-width="1.5"/>
       <g transform="translate(-13 -13)" stroke="#3E4D79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="20" height="16" rx="3"/><path d="M3 10h20m-15 6h5"/></g>
