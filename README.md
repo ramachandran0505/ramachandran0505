@@ -46,11 +46,14 @@ A finance tracker that stores transactions on the device so users can log expens
 
 ## GitHub activity
 
-[![Recent GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=ramachandran0505&bg_color=192535&color=F5F2EB&line=98CEC0&point=F5F2EB&area=true&area_color=326A60&hide_border=true&hide_title=true&radius=12)](https://github.com/ramachandran0505#js-contribution-activity)
-
 [![GitHub contribution streak for Ramachandran B](https://streak-stats.demolab.com?user=ramachandran0505&background=192535&ring=98CEC0&fire=98CEC0&currStreakLabel=98CEC0&sideLabels=F5F2EB&currStreakNum=F5F2EB&sideNums=F5F2EB&dates=BDC6D5&stroke=526477&hide_border=true&border_radius=12)](https://github.com/ramachandran0505#js-contribution-activity)
 
-[Contribution history](https://github.com/ramachandran0505#js-contribution-activity) · [GitHub achievements](https://github.com/ramachandran0505?tab=achievements)
+[View contribution history →](https://github.com/ramachandran0505#js-contribution-activity)
+
+### GitHub achievements
+
+<a href="https://github.com/ramachandran0505?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="58" height="58" alt="Pull Shark achievement"></a>
+<a href="https://github.com/ramachandran0505?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="58" height="58" alt="YOLO achievement"></a>
 
 ## Experience and education
 
