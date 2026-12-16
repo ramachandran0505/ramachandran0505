@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-labelledby="title summary">
+  <title id="title">FinovaX offline workflow</title>
+  <desc id="summary">Log a transaction, save it on the device, and view spending by category.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#3E4D79" opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="840" height="148" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="840" height="148" fill="#EDF0FA"/>
+    <rect width="840" height="148" fill="url(#grid)"/>
+    <path d="M4 0v148" stroke="#3E4D79" stroke-width="8"/>
+    <path d="M182 55h198m83 0h194" fill="none" stroke="#9CA8CA" stroke-width="2" stroke-dasharray="4 7" stroke-linecap="round"/>
+    <path d="m369 50 8 5-8 5m278-10 8 5-8 5" fill="none" stroke="#3E4D79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(141 55)">
+      <circle r="29" fill="#FAFAFF" stroke="#9CA8CA" stroke-width="1.5"/>
+      <g transform="translate(-13 -13)" stroke="#3E4D79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="20" height="16" rx="3"/><path d="M3 10h20m-15 6h5"/></g>
+      <text y="61" text-anchor="middle" fill="#3E4D79" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="650">Log transaction</text>
+    </g>
+    <g transform="translate(420 55)">
+      <circle r="29" fill="#FAFAFF" stroke="#9CA8CA" stroke-width="1.5"/>
+      <g transform="translate(-13 -13)" stroke="#3E4D79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="14" height="22" rx="3"/><path d="m10 12 2 2 4-4m-4 10h2"/></g>
+      <text y="61" text-anchor="middle" fill="#3E4D79" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="650">Save on device</text>
+    </g>
+    <g transform="translate(699 55)">
+      <circle r="29" fill="#FAFAFF" stroke="#9CA8CA" stroke-width="1.5"/>
+      <g transform="translate(-13 -13)" stroke="#3E4D79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v18h19M9 18v-5m5 5V8m5 10V5"/></g>
+      <text y="61" text-anchor="middle" fill="#3E4D79" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="650">Review spending</text>
+    </g>
+  </g>
+</svg>
