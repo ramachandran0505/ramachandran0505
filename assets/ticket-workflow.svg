@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-labelledby="title summary">
+  <title id="title">Ticket Management System workflow</title>
+  <desc id="summary">Submit a complaint, assign staff, and track resolution.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#225747" opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="840" height="148" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="840" height="148" fill="#EAF3ED"/>
+    <rect width="840" height="148" fill="url(#grid)"/>
+    <path d="M4 0v148" stroke="#225747" stroke-width="8"/>
+    <path d="M182 55h198m83 0h194" fill="none" stroke="#87AFA1" stroke-width="2" stroke-dasharray="4 7" stroke-linecap="round"/>
+    <path d="m369 50 8 5-8 5m278-10 8 5-8 5" fill="none" stroke="#225747" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(141 55)">
+      <circle r="29" fill="#F8FCF9" stroke="#87AFA1" stroke-width="1.5"/>
+      <g transform="translate(-13 -13)" stroke="#225747" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="18" height="20" rx="3"/><path d="M8 9h10m-10 5h10m-10 5h5"/></g>
+      <text y="61" text-anchor="middle" fill="#225747" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="650">Submit complaint</text>
+    </g>
+    <g transform="translate(420 55)">
+      <circle r="29" fill="#F8FCF9" stroke="#87AFA1" stroke-width="1.5"/>
+      <g transform="translate(-13 -13)" stroke="#225747" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><path d="M2 23v-2c0-4 3-7 8-7 1 0 2 0 3 1m7-3v9m-4-4h8"/></g>
+      <text y="61" text-anchor="middle" fill="#225747" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="650">Assign staff</text>
+    </g>
+    <g transform="translate(699 55)">
+      <circle r="29" fill="#F8FCF9" stroke="#87AFA1" stroke-width="1.5"/>
+      <g transform="translate(-13 -13)" stroke="#225747" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="13" r="10"/><path d="m8 13 3 3 7-7"/></g>
+      <text y="61" text-anchor="middle" fill="#225747" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="650">Track resolution</text>
+    </g>
+  </g>
+</svg>
