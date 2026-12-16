@@ -1,4 +1,4 @@
-# ![Ramachandran B — Full-stack web and mobile development](./assets/profile-banner.svg)
+# ![Ramachandran B — Full-stack web and mobile development](https://raw.githubusercontent.com/ramachandran0505/ramachandran0505/67ee440e7892c2e80c3e6e2aab0f0fdd5ff44d7a/assets/profile-banner.svg)
 
 I’m an MCA student at RVS College of Arts and Science, Coimbatore. I build software for campus workflows and everyday use, with React and React Native on the frontend and Node.js, Express, and MongoDB on the backend.
 
