@@ -2,7 +2,7 @@
 
 I’m an MCA student at RVS College of Arts and Science, Coimbatore. I build campus web apps and mobile tools with React, React Native, Node.js, Express, and MongoDB.
 
-[Live portfolio](https://1p25mc042.rvscasmcafsd2k25.in/) · [Portfolio source](https://github.com/ramachandran0505/Portfolio) · [LinkedIn](https://www.linkedin.com/in/ramachandran-exe/) · [Email](mailto:ramachandranboominathan@gmail.com)
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-225747?style=flat-square&logo=googlechrome&logoColor=FFFFFF)](https://1p25mc042.rvscasmcafsd2k25.in/) [![Portfolio Source](https://img.shields.io/badge/Portfolio%20Source-192535?style=flat-square&logo=github&logoColor=A7E0D0)](https://github.com/ramachandran0505/Portfolio) [![LinkedIn](https://img.shields.io/badge/LinkedIn-192535?style=flat-square&logo=linkedin&logoColor=A7E0D0)](https://www.linkedin.com/in/ramachandran-exe/) [![Email](https://img.shields.io/badge/Email-192535?style=flat-square&logo=maildotru&logoColor=A7E0D0)](mailto:ramachandranboominathan@gmail.com)
 
 ## Selected projects
 
@@ -32,6 +32,25 @@ A finance tracker that stores transactions on the device so users can log expens
 
 [Source code](https://github.com/ramachandran0505/FinovaX)  
 *React Native, Expo, AsyncStorage*
+
+## Tech stack
+
+**Web and mobile**  
+![JavaScript](https://img.shields.io/badge/JavaScript-192535?style=flat-square&logo=javascript&logoColor=A7E0D0) ![React](https://img.shields.io/badge/React-192535?style=flat-square&logo=react&logoColor=A7E0D0) ![React Native](https://img.shields.io/badge/React%20Native-192535?style=flat-square&logo=react&logoColor=A7E0D0) ![Expo](https://img.shields.io/badge/Expo-192535?style=flat-square&logo=expo&logoColor=A7E0D0)
+
+**APIs and data**  
+![Node.js](https://img.shields.io/badge/Node.js-192535?style=flat-square&logo=nodedotjs&logoColor=A7E0D0) ![Express](https://img.shields.io/badge/Express-192535?style=flat-square&logo=express&logoColor=A7E0D0) ![MongoDB](https://img.shields.io/badge/MongoDB-192535?style=flat-square&logo=mongodb&logoColor=A7E0D0)
+
+**Tooling**  
+![Git](https://img.shields.io/badge/Git-192535?style=flat-square&logo=git&logoColor=A7E0D0) ![Postman](https://img.shields.io/badge/Postman-192535?style=flat-square&logo=postman&logoColor=A7E0D0) ![Vercel](https://img.shields.io/badge/Vercel-192535?style=flat-square&logo=vercel&logoColor=A7E0D0)
+
+## GitHub activity
+
+[![Recent GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=ramachandran0505&bg_color=192535&color=F5F2EB&line=98CEC0&point=F5F2EB&area=true&area_color=326A60&hide_border=true&hide_title=true&radius=12)](https://github.com/ramachandran0505#js-contribution-activity)
+
+[![GitHub contribution streak for Ramachandran B](https://streak-stats.demolab.com?user=ramachandran0505&background=192535&ring=98CEC0&fire=98CEC0&currStreakLabel=98CEC0&sideLabels=F5F2EB&currStreakNum=F5F2EB&sideNums=F5F2EB&dates=BDC6D5&stroke=526477&hide_border=true&border_radius=12)](https://github.com/ramachandran0505#js-contribution-activity)
+
+[Contribution history](https://github.com/ramachandran0505#js-contribution-activity) · [GitHub achievements](https://github.com/ramachandran0505?tab=achievements)
 
 ## Experience and education
 
