@@ -1,31 +1,36 @@
 # ![Ramachandran B — Full-stack web and mobile development](https://raw.githubusercontent.com/ramachandran0505/ramachandran0505/67ee440e7892c2e80c3e6e2aab0f0fdd5ff44d7a/assets/profile-banner.svg)
 
-I’m an MCA student at RVS College of Arts and Science, Coimbatore. I build software for campus workflows and everyday use, with React and React Native on the frontend and Node.js, Express, and MongoDB on the backend.
+I’m an MCA student at RVS College of Arts and Science, Coimbatore. I build campus web apps and mobile tools with React, React Native, Node.js, Express, and MongoDB.
 
 [Live portfolio](https://1p25mc042.rvscasmcafsd2k25.in/) · [Portfolio source](https://github.com/ramachandran0505/Portfolio) · [LinkedIn](https://www.linkedin.com/in/ramachandran-exe/) · [Email](mailto:ramachandranboominathan@gmail.com)
 
-## Selected work
+## Selected projects
 
-### [Ticket Management System](https://github.com/ramachandran0505/Tms-App)
+### Ticket Management System
 
-A campus help desk that gives each complaint a clear owner and status. Users submit tickets, administrators assign them, and staff update the ticket through resolution. The app uses JWT authentication and role-based permissions to support those handoffs.
+A campus help desk that gives each complaint an owner and status. JWT authentication and role-based permissions determine who can submit, assign, and update tickets.
 
+![Ticket workflow: submit a complaint, assign staff, and track resolution](./assets/ticket-workflow.svg)
+
+[Live TMS](https://tms042.rvscasmcafsd2k25.in/login) · [Source code](https://github.com/ramachandran0505/Tms-App)  
 *React, Node.js, Express, MongoDB*
 
-[Open live TMS](https://tms042.rvscasmcafsd2k25.in/login)
+### RVSCAS DevSphere
 
-### [RVSCAS DevSphere](https://github.com/ramachandran0505/Rvscas-DevSphere)
+A portal for MCA projects and events. Students can submit ideas and track their review status. Department administrators use a dashboard to review ideas and moderate feedback.
 
-An innovation portal for the MCA department. Students can browse projects and events, submit ideas, and track their review status. Department administrators use a dashboard to review submissions and moderate feedback.
+![DevSphere workflow: submit an idea, review it, and check its status](./assets/devsphere-workflow.svg)
 
+[Live DevSphere](https://www.rvscasmcafsd2k25.in/) · [Source code](https://github.com/ramachandran0505/Rvscas-DevSphere)  
 *React, Vite, Node.js, Express, MongoDB*
 
-[Open live DevSphere](https://www.rvscasmcafsd2k25.in/)
+### FinovaX
 
-### [FinovaX](https://github.com/ramachandran0505/FinovaX)
+A finance tracker that stores transactions on the device so users can log expenses and review spending by category offline. The app supports light and dark themes.
 
-A React Native finance tracker for reviewing transactions and spending by category. I used on-device storage so users can record and review transactions offline, and added light and dark themes across the app.
+![FinovaX workflow: log a transaction, save it on the device, and review spending](./assets/finovax-workflow.svg)
 
+[Source code](https://github.com/ramachandran0505/FinovaX)  
 *React Native, Expo, AsyncStorage*
 
 ## Experience and education
